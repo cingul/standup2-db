@@ -1,0 +1,4 @@
+dbs:
+  - path: /app/data/standup2.db
+    replicas:
+      - url: gcs://standup2-db-replica/standup2.db

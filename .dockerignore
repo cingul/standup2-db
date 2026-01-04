@@ -1,0 +1,9 @@
+target/
+**/*.rs.bk
+.env
+standup2.db
+standup2.db-shm
+standup2.db-wal
+.git
+.gitignore
+Dockerfile
